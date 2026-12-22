@@ -16,7 +16,7 @@
 #set document(title: "Tobias Hoffmann – Curriculum Vitae", author: "Tobias Hoffmann")
 
 // The same line, set closely under a job's bullet points
-#let job-facts(..items) = block(above: 9pt, facts(..items))
+#let job-facts(..items) = block(above: 7pt, facts(..items))
 
 // Contact rows, laid out by hand so no separator ends up at the end of a line
 #let info = metadata.personal.info
@@ -153,8 +153,9 @@
 
 #let level(body) = text(fill: luma(110), body)
 
-#cv-skill(type: [Software], info: [Python, Rust, C, shell scripting, Linux, Git, Docker])
-#cv-skill(type: [Hardware], info: [Firmware development, electronics prototyping, 3D printing, CAD, FPV drones])
-#cv-skill(type: [Theory], info: [Probability theory, type theory, physics simulation, cognitive science, RF and radar principles])
+#cv-skill(type: [Programming], info: [Python, Rust, C, shell scripting])
+#cv-skill(type: [Systems], info: [Linux, Git, Docker, firmware development])
+#cv-skill(type: [Hardware], info: [Electronics prototyping, 3D printing, CAD, FPV drones])
+#cv-skill(type: [Science], info: [Probability theory, type theory, physics simulation, cognitive science, geospatial data, RF and radar principles])
 #cv-skill(type: [Languages], info: [German #level[(native)], English #level[(C2)], Japanese #level[(A1)], Chinese #level[(A1)]])
 #cv-skill(type: [Interests], info: [Bouldering, hiking, music, history])
